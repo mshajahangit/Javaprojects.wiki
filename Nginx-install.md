@@ -8,7 +8,6 @@ tar zxvf openresty-1.9.15.1.tar.gz
 
 cd openresty-1.9.15.1
 
-
 ./configure \
 --sbin-path=/usr/sbin/nginx \
 --conf-path=/etc/nginx/nginx.conf \
